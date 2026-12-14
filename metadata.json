@@ -1,0 +1,8 @@
+{
+  "name": "SwaraStudio",
+  "description": "Studio sintesis suara AI multibahasa dengan 5 karakter suara wanita, pilihan gaya bicara, dan kontrol tempo presisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
